@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Troublingshooting Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <h1>IT Troubleshooting Simulator</h1>
+    <p>
+        Welcome to the IT Troublingshooting Simulator!
+        Practice diagnosing and fixing real-world computer problems.
+    </p>
+
+    <button id="startBtn">Start Troubleshooting</button>
+
+    <div id="ticket" style="display: none;">
+        <h2>Support Ticket #001</h2>
+        <h3>Problem: No Internet Connection</h3>
+        <p>
+            A customer reports that their Windows computer cannot connect to the Internet. Other devices are connecting normally.
+        </p>
+        <h3>What would you like to investigate? </h3>
+        <button id="networkBtn">Check Network Settings</button>
+        <button id="routerBtn">Check Router</button>
+        <button id="driverBtn">Check Network Driver</button>
+        <div id="diagnosticResult"></div>
+        <div id="repairOptions" style="display: none;">
+            <h3>Choose a Repair</h3>
+            <p> Based on your investigaition, how would you like to fix the problem?
+            </p>
+        <button id="wifiFix">Enable Wi-Fi</button>
+        <button id="routerFix">Restart Router</button>
+        <button id="driverFix">Reinstall Network Driver</button>
+        </div>
+
+        <div id="repairResult"></div>
+
+        <button id="nextTicketBtn" style="display: none;">Next Support Ticket</button> 
+        </div>
+
+        <div id="ticket2" style="display: none;">
+            
+            <h2>Support Ticket #002</h2>
+            <h3>Problem: Computer Won't Turn On </h3>
+            <p>
+                A customer reports that their desktop computer will not power on when they press the power button. There are no lights or sounds. 
+            </p>
+            <h3>What would you like to investigate?</h3>
+            <button id="cableBtn">Check Power Cable</button>
+            <button id="outletBtn">Test Wall Outlet</button>
+            <button id="powerBtn">Check Power Supply</button>
+
+            <div id="diagnosticResult2"></div>
+
+                <div id="repairOptions2" style="display: none;">
+                    <h3>Choose a Repair</h3>
+                    <p>
+                        Based on your investigation, how would you like to fix the problem?
+                    </p>
+
+                    <button id="cableFix">Reconnect Power Cable</button>
+                    <button id="outletFix">Use a Different Outlet</button>
+                    <button id="powerFix">Replace Power Supply</button>
+                </div>
+
+                <div id="repairResult2"></div>
+
+                <button id="nextTicketBtn2" style="display:none">Next Support Ticket</button>
+
+            
+        </div>
+        <div id="ticket3" style="display: none">
+            <h2>Support Ticket #003</h2>
+            <h3>Problem: Computer Running Extremely Slow</h3>
+            <p>
+                A customer reports that their computer is running very slowly. Programs take a long time to open, and the computer frequently freezes.
+            </p>
+            <h3>What would you like to investigate?</h3>
+            <button id="taskBtn">Check Task Manager</button>
+            <button id="storageBtn">Check Storage</button>
+            <button id="startupBtn">Check Startup Programs</button>
+            <div id="diagnosticResult3"></div>
+            <div id="repairOptions3" style="display: none;">
+                <h3>Choose a Repair</h3>
+                <p>
+                    Based on your investigation, how would you like to fix the problem?
+                </p>
+            <button id="taskFix">Close Unnecessary Programs</button>
+            <button id="storageFix">Free Up Storage Space</button>
+            <button id="startupFix">Disable Startup Programs</button>    
+            </div>
+
+            <div id="repairResult3"></div>
+            <button id="nextTicketBtn3" style="display: none;">Next Support Ticket</button>
+
+           
+        </div>
+
+         <div id="ticket4" style="display: none;">
+            <h2>Support Ticket #004</h2>
+            <h3>Problem: Printer Not Printing</h3>
+            <p>
+                A customer reports that their printer is not printing documents, even though it is turned on.
+            </p>
+            <h3>What would you like to investigate?</h3>
+            <button id="printerConnectionBtn">Check Printer Connection</button>
+            <button id="printQueueBtn">Check Print Queue</button>
+            <button id="printerDriverBtn">Check Printer Driver</button>
+            <div id="diagnosticResult4"></div>
+            <div id="repairOptions4" style="display: none;">
+                <h3>Choose a Repair</h3>
+                <p>
+                    Based on your investigation, How would you like to fix the problem?
+                </p>
+                <button id="printerConnectionFix">Reconnect Printer</button>
+                <button id="printQueueFix">Clear Print Queue</button>
+                <button id="printerDriverFix">Reinstall Printer Driver</button>
+            </div>
+            <div id="repairResult4"></div>
+
+            <button id="nextTicketBtn4" style="display: none;">Next Support Ticket</button>
+         </div>
+
+         <div id="ticket5" style="display: none;">
+            <h2>Support Ticket #005</h2>
+            <h3>Problem: Monitor Showing No Signal</h3>
+            <p>
+                A customer reports that their computer is turning on, but their monitor displays a "No Signal" message.
+            </p>
+            <h3>What would you like to investigate?</h3>
+            <button id="monitorPowerBtn">Check Monitor Power</button>
+            <button id="displayCableBtn">Check Display Cable</button>
+            <button id="inputSourceBtn">Check Input Source</button>
+
+            <div id="diagnosticResult5"></div>
+            <div id="repairOptions5" style="display: none;">
+                <h3>Choose a Repair</h3>
+                <p>
+                    Based on your investigation, how would you like to fix the problem?
+                </p>
+                <button id="monitorPowerFix">Turn On Monitor</button>
+                <button id="displayCableFix">Reconnect Display Cable</button>
+                <button id="inputSourceFix">Change Input Source</button>
+            </div>
+            <div id="repairResult5"></div>
+            <button id="finishBtn" style="display: none;">Finish Simulator</button>
+         </div>
+
+         <div id="completionScreen" style="display: none;">
+            <h1>Congratulations!</h1>
+            <h2>All Support Tickets Resolved!</h2>
+            <p>
+                You have successfully completed all five IT support tickets.
+            </p>
+            <p>
+                Great job using your troubleshooting and problem solving skills!
+            </p>
+            <h2>Tickets Resolved: 5/5</h2>
+            <button id="restartBtn">Restart Simulator</button>
+         </div>
+    
+
+
+  <script src="script.js"></script>  
+</body>
+</html>
